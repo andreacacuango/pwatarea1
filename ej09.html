@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicio 9 - Galería de Imágenes</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef4fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #17365d, #1675c5);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #17365d;
+        }
+
+        .tarjeta {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .imagen {
+            background-color: #eef5fc;
+            border-radius: 12px;
+            padding: 15px;
+            border: 2px solid #d2e5f5;
+        }
+
+        .imagen h3 {
+            color: #17365d;
+        }
+
+        .imagen button {
+            width: 100%;
+            padding: 0;
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+
+        .imagen svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .imagen button:hover svg {
+            transform: scale(1.04);
+        }
+
+        .imagen button:focus-visible {
+            outline: 3px solid #1675c5;
+            outline-offset: 4px;
+        }
+
+        .boton {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: #1675c5;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .boton:hover {
+            background-color: #0e4f89;
+        }
+
+        /* VENTANA EMERGENTE */
+
+        dialog {
+            width: min(90%, 650px);
+            max-height: 90vh;
+            border: none;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        dialog::backdrop {
+            background-color: rgba(0,0,0,0.8);
+        }
+
+        dialog svg {
+            width: 100%;
+            max-height: 55vh;
+        }
+
+        .cerrar {
+            background-color: #c0392b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 800px) {
+            .galeria {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Ejercicio 9: Galería de Imágenes</h1>
+        <p>Andrea Mishel Cacuango Cabascango</p>
+    </header>
+
+    <main>
+
+        <section class="tarjeta">
+
+            <h2>Mis pasatiempos favoritos</h2>
+
+            <p>
+                Esta galería presenta tres pasatiempos.
+                Haz clic sobre cada imagen para ampliarla.
+            </p>
+
+            <div class="galeria">
+
+                <!-- IMAGEN 1: MÚSICA -->
+
+                <article class="imagen">
+
+                    <h3>Escuchar música</h3>
+
+                    <button type="button"
+                            class="abrir"
+                            data-titulo="Escuchar música"
+                            aria-label="Ampliar imagen de música">
+
+                        <svg viewBox="0 0 300 200"
+                             xmlns="http://www.w3.org/2000/svg"
+                             role="img"
+                             aria-label="Ilustración musical">
+
+                            <rect width="300" height="200"
+                                  fill="#d9eaff"/>
+
+                            <circle cx="150" cy="100"
+                                    r="65" fill="#1675c5"/>
+
+                            <path d="M140 55 L190 45 L190 125"
+                                  stroke="white"
+                                  stroke-width="10"
+                                  fill="none"/>
+
+                            <circle cx="125" cy="130"
+                                    r="18" fill="white"/>
+
+                            <circle cx="175" cy="125"
+                                    r="18" fill="white"/>
+
+                        </svg>
+
+                    </button>
+
+                    <p>
+                        La música es una forma de
+                        entretenimiento y relajación.
+                    </p>
+
+                </article>
+
+                <!-- IMAGEN 2: PELÍCULAS -->
+
+                <article class="imagen">
+
+                    <h3>Ver películas</h3>
+
+                    <button type="button"
+                            class="abrir"
+                            data-titulo="Ver películas"
+                            aria-label="Ampliar imagen de películas">
+
+                        <svg viewBox="0 0 300 200"
+                             xmlns="http://www.w3.org/2000/svg"
+                             role="img"
+                             aria-label="Ilustración de cine">
+
+                            <rect width="300" height="200"
+                                  fill="#ede0ff"/>
+
+                            <rect x="45" y="45"
+                                  width="210" height="125"
+                                  rx="12" fill="#5b2c83"/>
+
+                            <rect x="55" y="55"
+                                  width="190" height="105"
+                                  rx="5" fill="#9b59b6"/>
+
+                            <polygon points="125,75 125,140 185,107"
+                                     fill="white"/>
+
+                            <circle cx="60" cy="35"
+                                    r="8" fill="#5b2c83"/>
+
+                            <circle cx="90" cy="35"
+                                    r="8" fill="#5b2c83"/>
+
+                        </svg>
+
+                    </button>
+
+                    <p>
+                        Disfrutar películas y series
+                        durante el tiempo libre.
+                    </p>
+
+                </article>
+
+                <!-- IMAGEN 3: TECNOLOGÍA -->
+
+                <article class="imagen">
+
+                    <h3>Aprender tecnología</h3>
+
+                    <button type="button"
+                            class="abrir"
+                            data-titulo="Aprender tecnología"
+                            aria-label="Ampliar imagen de tecnología">
+
+                        <svg viewBox="0 0 300 200"
+                             xmlns="http://www.w3.org/2000/svg"
+                             role="img"
+                             aria-label="Ilustración tecnológica">
+
+                            <rect width="300" height="200"
+                                  fill="#d6f4ec"/>
+
+                            <rect x="45" y="35"
+                                  width="210" height="120"
+                                  rx="10" fill="#17365d"/>
+
+                            <rect x="58" y="47"
+                                  width="184" height="95"
+                                  fill="#2ca58d"/>
+
+                            <text x="150" y="105"
+                                  font-size="38"
+                                  fill="white"
+                                  text-anchor="middle"
+                                  font-family="monospace">
+                                &lt;/&gt;
+                            </text>
+
+                            <path d="M105 155 L195 155 L215 175 L85 175 Z"
+                                  fill="#78909c"/>
+
+                        </svg>
+
+                    </button>
+
+                    <p>
+                        Aprender programación y
+                        herramientas informáticas.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="tarjeta">
+
+            <h2>Galería interactiva</h2>
+
+            <p>
+                Selecciona cualquiera de las tres imágenes.
+                Se abrirá una ventana emergente
+                con la ilustración ampliada.
+            </p>
+
+            <a href="ej07.html" class="boton">
+                Ir al Ejercicio 7
+            </a>
+
+            <a href="index.html" class="boton">
+                Volver al inicio
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- VENTANA EMERGENTE -->
+
+    <dialog id="ventana">
+
+        <h2 id="tituloImagen"></h2>
+
+        <div id="imagenGrande"></div>
+
+        <p>Imagen ampliada del pasatiempo seleccionado.</p>
+
+        <button type="button" class="cerrar" id="cerrar">
+            Cerrar imagen
+        </button>
+
+    </dialog>
+
+    <footer>
+
+        <p>Tarea Práctica 1 - Ejercicio 9</p>
+
+        <p>Andrea Mishel Cacuango Cabascango</p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const ventana = document.getElementById("ventana");
+
+        const imagenGrande =
+            document.getElementById("imagenGrande");
+
+        const tituloImagen =
+            document.getElementById("tituloImagen");
+
+        const botones =
+            document.querySelectorAll(".abrir");
+
+        botones.forEach(function(boton) {
+
+            boton.addEventListener("click", function() {
+
+                const imagen = boton.querySelector("svg");
+
+                imagenGrande.replaceChildren(
+                    imagen.cloneNode(true)
+                );
+
+                tituloImagen.textContent =
+                    boton.dataset.titulo;
+
+                ventana.showModal();
+
+            });
+
+        });
+
+        document.getElementById("cerrar")
+            .addEventListener("click", function() {
+
+                ventana.close();
+
+            });
+
+        ventana.addEventListener("click", function(event) {
+
+            if (event.target === ventana) {
+                ventana.close();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicio 8 - Diseño Responsivo</title>
+
+    <style>
+
+        /* CONFIGURACIÓN GENERAL */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef4fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background: linear-gradient(135deg, #17365d, #1675c5);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        /* MENÚ DE NAVEGACIÓN */
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            background-color: #17365d;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 18px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #1675c5;
+        }
+
+        nav a:active,
+        nav a:focus {
+            background-color: #ffcc00;
+            color: #17365d;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        main {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        /* PRESENTACIÓN */
+
+        .presentacion {
+            background-color: white;
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #17365d;
+            border-bottom: 2px solid #1675c5;
+            padding-bottom: 10px;
+        }
+
+        /* ORGANIZACIÓN EN COLUMNAS */
+
+        .contenido-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        /* TARJETAS */
+
+        .tarjeta {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .tarjeta h3 {
+            color: #24558a;
+        }
+
+        .tarjeta p {
+            text-align: justify;
+        }
+
+        /* LISTAS */
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* BOTONES */
+
+        .boton {
+            display: inline-block;
+            background-color: #1675c5;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        .boton:hover {
+            background-color: #0e4f89;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* =====================================
+           DISEÑO RESPONSIVO PARA TABLETAS
+        ===================================== */
+
+        @media (max-width: 900px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .contenido-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 15px;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+
+        }
+
+        /* =====================================
+           DISEÑO RESPONSIVO PARA CELULARES
+        ===================================== */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding: 30px 15px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            header p {
+                font-size: 15px;
+            }
+
+            /* MENÚ VERTICAL */
+
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            nav a {
+                display: block;
+                text-align: center;
+                width: 100%;
+                background-color: #24558a;
+            }
+
+            /* UNA SOLA COLUMNA */
+
+            .contenido-grid {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                margin: 15px auto;
+                padding: 12px;
+            }
+
+            .presentacion {
+                padding: 20px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <h1>Ejercicio 8: Diseño Responsivo</h1>
+
+        <p>Andrea Mishel Cacuango Cabascango</p>
+
+        <p>
+            Página adaptable a computadoras,
+            tabletas y celulares
+        </p>
+
+    </header>
+
+    <!-- NAVEGACIÓN -->
+
+    <nav aria-label="Navegación principal">
+
+        <a href="index.html">Inicio</a>
+
+        <a href="ej05.html#presentacion">
+            Mi biografía
+        </a>
+
+        <a href="ej05.html#formacion">
+            Formación
+        </a>
+
+        <a href="ej05.html#experiencia">
+            Experiencia
+        </a>
+
+        <a href="ej05.html#habilidades">
+            Habilidades
+        </a>
+
+        <a href="ej05.html#objetivos">
+            Objetivos
+        </a>
+
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Facebook
+        </a>
+
+        <a href="https://www.instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Instagram
+        </a>
+
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+
+        <section class="presentacion">
+
+            <h2>Bienvenidos a mi página responsiva</h2>
+
+            <p>
+                Mi nombre es
+                <strong>
+                    Andrea Mishel Cacuango Cabascango
+                </strong>.
+            </p>
+
+            <p>
+                Soy técnica en sistemas, con formación
+                en Tecnología en Análisis de Sistemas.
+            

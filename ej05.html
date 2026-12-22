@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicio 5 - Mi Biografía</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* COLOR DE FONDO DE LA PÁGINA */
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eaf2f8;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background: linear-gradient(135deg, #17365d, #1675c5);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        /* TAMAÑO Y COLOR DEL ENCABEZADO */
+
+        header h1 {
+            font-size: 38px;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #eaf2f8;
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+
+        main {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        /* TARJETAS */
+
+        .tarjeta {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* TÍTULOS */
+
+        h2 {
+            color: #17365d;
+            font-size: 25px;
+            border-bottom: 2px solid #1675c5;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #24558a;
+        }
+
+        /* PÁRRAFOS */
+
+        p {
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        /* LISTAS */
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            font-size: 17px;
+        }
+
+        /* CAJA DE PRESENTACIÓN */
+
+        .presentacion {
+            background-color: #eef5fc;
+            padding: 20px;
+            border-left: 5px solid #1675c5;
+            border-radius: 8px;
+        }
+
+        /* BOTÓN */
+
+        .boton {
+            display: inline-block;
+            background-color: #1675c5;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .boton:hover {
+            background-color: #0e4f89;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            text-align: center;
+        }
+
+        /* DISEÑO RESPONSIVO */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            main {
+                margin: 15px auto;
+                padding: 12px;
+            }
+
+            .tarjeta {
+                padding: 18px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <h1>Mi Biografía Personal</h1>
+
+        <p>
+            Andrea Mishel Cacuango Cabascango
+        </p>
+
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+
+        <section id="presentacion" class="tarjeta">
+             <h2>¿Quién soy?</h2>
+
+            <div class="presentacion">
+
+                <p>
+                    Mi nombre es
+                    <strong>
+                        Andrea Mishel Cacuango Cabascango
+                    </strong>.
+
+                    Soy técnica en sistemas, con formación
+                    en Tecnología en Análisis de Sistemas.
+
+                    Me interesa el mundo de la informática,
+                    el desarrollo tecnológico y el aprendizaje
+                    de nuevas herramientas digitales.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FORMACIÓN ACADÉMICA -->
+
+        <section id="formacion" class="tarjeta">
+            <h2>Mi Formación Académica</h2>
+
+            <h3>Tecnología en Análisis de Sistemas</h3>
+
+            <p>
+                Mi formación académica está orientada
+                al área de la tecnología, especialmente
+                al análisis de sistemas informáticos
+                y al uso de herramientas digitales.
+            </p>
+
+            <p>
+                A través de mis estudios busco fortalecer
+                mis conocimientos en programación,
+                desarrollo web y nuevas tecnologías.
+            </p>
+
+        </section>
+
+        <!-- EXPERIENCIA LABORAL -->
+
+        <section id="experiencia" class="tarjeta">
+            <h2>Mi Experiencia Laboral</h2>
+
+            <h3>Papelería Aguirre</h3>
+
+            <p>
+                Cuento con experiencia laboral
+                en Papelería Aguirre, donde he tenido
+                la oportunidad de desenvolverme
+                en un entorno comercial.
+            </p>
+
+            <p>
+                Esta experiencia me ha permitido
+                fortalecer habilidades relacionadas
+                con la responsabilidad, la organización
+                y el trabajo en equipo.
+            </p>
+
+        </section>
+
+        <!-- HABILIDADES -->
+
+        <section id="habilidades" class="tarjeta">
+            <h2>Mis Habilidades</h2>
+
+            <ul>
+
+                <li>Conocimientos informáticos.</li>
+
+                <li>Manejo de herramientas digitales.</li>
+
+                <li>Conocimientos básicos de HTML y CSS.</li>
+
+                <li>Organización y responsabilidad.</li>
+
+                <li>Trabajo en equipo.</li>
+
+                <li>Capacidad de aprendizaje.</li>
+
+            </ul>
+
+        </section>
+
+        <!-- OBJETIVOS -->
+
+        <section id="objetivos" class="tarjeta">
+           <h2>Mis Objetivos Profesionales</h2>
+
+            <p>
+                Uno de mis principales objetivos
+                es continuar desarrollando mis conocimientos
+                en el área tecnológica.
+            </p>
+
+            <p>
+                Aspiro a fortalecer mis habilidades
+                en programación y análisis de sistemas,
+                con la finalidad de aplicar estos
+                conocimientos en futuros proyectos
+                profesionales.
+            </p>
+
+        </section>
+
+        <!-- REGRESAR AL INICIO -->
+
+        <section class="tarjeta">
+
+            <a href="index.html" class="boton">
+                Volver a la página principal
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Tarea Práctica 1 - Ejercicio 5
+        </p>
+
+        <p>
+            Andrea Mishel Cacuango Cabascango
+        </p>
+
+    </footer>
+
+</body>
+</html>

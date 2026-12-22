@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicio 3 - Tablas</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef4fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .tarjeta {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 {
+            color: #17365d;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th {
+            background-color: #17365d;
+            color: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eef5fc;
+        }
+
+        tr:hover {
+            background-color: #dcecfb;
+        }
+
+        .boton {
+            display: inline-block;
+            background-color: #1675c5;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            margin-top: 25px;
+        }
+
+        .boton:hover {
+            background-color: #0e4f89;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+
+            main {
+                margin: 15px auto;
+                padding: 12px;
+            }
+
+            .tarjeta {
+                padding: 15px;
+            }
+
+            th, td {
+                padding: 10px;
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Ejercicio 3: Tablas en HTML</h1>
+        <p>Programación Web Avanzada</p>
+    </header>
+
+    <main>
+
+        <section class="tarjeta">
+
+            <h2>Países y sus Capitales</h2>
+
+            <p>
+                En la siguiente tabla se presentan
+                tres países con sus respectivas capitales.
+            </p>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>N.º</th>
+                        <th>País</th>
+                        <th>Capital</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Ecuador</td>
+                        <td>Quito</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Colombia</td>
+                        <td>Bogotá</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Perú</td>
+                        <td>Lima</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <a href="index.html" class="boton">
+                Volver a la página principal
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Tarea Práctica 1 - Ejercicio 3
+        </p>
+        <p>
+            Andrea Mishel Cacuango Cabascango
+        </p>
+    </footer>
+
+</body>
+</html>

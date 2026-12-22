@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicio 7 - Menú de Navegación</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef4fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background: linear-gradient(135deg, #17365d, #1675c5);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+
+        /* BARRA DE NAVEGACIÓN */
+
+        nav {
+            background-color: #17365d;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 18px;
+            margin: 5px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        /* CAMBIO DE COLOR AL PASAR EL CURSOR */
+
+        nav a:hover {
+            background-color: #1675c5;
+        }
+
+        /* CAMBIO DE COLOR AL HACER CLIC */
+
+        nav a:active {
+            background-color: #ffcc00;
+            color: #17365d;
+        }
+
+        /* ENLACE SELECCIONADO */
+
+        nav a:focus {
+            background-color: #f4b400;
+            color: #17365d;
+            outline: 2px solid white;
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        /* TARJETAS */
+
+        .tarjeta {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #17365d;
+            border-bottom: 2px solid #1675c5;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #24558a;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* CAJA INFORMATIVA */
+
+        .informacion {
+            background-color: #e4f1fc;
+            border-left: 5px solid #1675c5;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        /* BOTONES */
+
+        .boton {
+            display: inline-block;
+            background-color: #1675c5;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .boton:hover {
+            background-color: #0e4f89;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* DISEÑO PARA CELULARES */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+
+            main {
+                margin: 15px auto;
+                padding: 12px;
+            }
+
+            .tarjeta {
+                padding: 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <h1>Ejercicio 7: Diseño de Navegación</h1>
+
+        <p>
+            Andrea Mishel Cacuango Cabascango
+        </p>
+
+    </header>
+
+    <!-- BARRA DE NAVEGACIÓN HORIZONTAL -->
+
+    <nav aria-label="Navegación principal">
+
+        <a href="index.html">Inicio</a>
+
+        <a href="ej05.html#presentacion">
+            Mi biografía
+        </a>
+
+        <a href="ej05.html#formacion">
+            Formación
+        </a>
+
+        <a href="ej05.html#experiencia">
+            Experiencia
+        </a>
+
+        <a href="ej05.html#habilidades">
+            Habilidades
+        </a>
+
+        <a href="ej05.html#objetivos">
+            Objetivos
+        </a>
+
+        <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Facebook
+        </a>
+
+        <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Instagram
+        </a>
+
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <section class="tarjeta">
+
+            <h2>Bienvenidos a mi página</h2>
+
+            <p>
+                Mi nombre es
+                <strong>
+                    Andrea Mishel Cacuango Cabascango
+                </strong>.
+            </p>
+
+            <p>
+                En esta página presento una barra de
+                navegación que permite acceder a
+                diferentes secciones de mi biografía
+                personal y a redes sociales.
+            </p>
+
+            <div class="informacion">
+
+                <h3>¿Cómo funciona el menú?</h3>
+
+                <p>
+                    El menú permite seleccionar
+                    diferentes opciones para navegar
+                    entre páginas y secciones.
+                </p>
+
+                <p>
+                    Al presionar los enlaces de mi
+                    biografía, podrás visualizar
+                    información sobre mi formación,
+                    experiencia y habilidades.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- NAVEGACIÓN INTERNA -->
+
+        <section class="tarjeta">
+
+            <h2>Navegación hacia mi biografía</h2>
+
+            <p>
+                Los siguientes enlaces permiten
+                acceder directamente a diferentes
+                secciones del Ejercicio 5.
+            </p>
+
+            <ul>
+
+                <li>
+                    <a href="ej05.html#presentacion">
+                        Conoce quién soy
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ej05.html#formacion">
+                        Mi formación académica
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ej05.html#experiencia">
+                        Mi experiencia laboral
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ej05.html#habilidades">
+                        Mis habilidades
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ej05.html#objetivos">
+                        Mis objetivos profesionales
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- REDES SOCIALES -->
+
+        <section class="tarjeta">
+
+            <h2>Enlaces externos</h2>
+
+            <p>
+                También podemos ingresar a
+                páginas externas utilizando
+                enlaces HTML.
+            </p>
+
+            <a
+                href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="boton">
+                Visitar Facebook
+            </a>
+
+            <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="boton">
+                Visitar Instagram
+            </a>
+
+        </section>
+
+        <!-- REGRESAR -->
+
+        <section class="tarjeta">
+
+            <a href="index.html" class="boton">
+                Volver a la página principal
+            </a>
+
+        </section>
+<section class="tarjeta">
+
+    <h2>Galería de mis pasatiempos</h2>
+
+    <p>
+        Conoce algunos de mis pasatiempos favoritos
+        mediante una galería de imágenes interactiva.
+    </p>
+
+    <a href="ej09.html" class="boton">
+        Ver galería de imágenes
+    </a>
+
+</section>
+    </main>
+
+    <footer>
+
+        <p>
+            Tarea Práctica 1 - Ejercicio 7
+        </p>
+
+        <p>
+            Andrea Mishel Cacuango Cabascango
+        </p>
+
+    </footer>
+
+</body>
+</html>
